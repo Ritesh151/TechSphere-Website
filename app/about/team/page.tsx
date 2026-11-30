@@ -42,7 +42,7 @@ export default function TeamPage() {
       id: "vishvraj",
       category: "leadership",
       name: "Vishvraj Rajput",
-      role: "Co-Founder",
+      role: "Managing Director",
       badge: "Operations & Growth",
       badgeColor: "bg-[#FAF1E8] text-[#7A4B29] border-[#E8DCD1]",
       avatarBg: "from-[#3D2516] to-[#7A4B29] text-[#FAF6F1]",
